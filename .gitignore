@@ -1,0 +1,30 @@
+# ComfyUI GNZ Nodes - Git Ignore
+
+# User requested ignore
+context.md
+
+# Application state
+.wedge_state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ComfyUI / Notebooks
+.ipynb_checkpoints/
